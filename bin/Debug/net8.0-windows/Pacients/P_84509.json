@@ -1,0 +1,9 @@
+{
+  "PacientId": "84509",
+  "Name": "Петр",
+  "LastName": "Ялымов",
+  "MiddleName": "Алексеевич",
+  "Birthday": "03.10.2005",
+  "PhoneNumber": "+71234567890",
+  "AppointmentStories": []
+}
